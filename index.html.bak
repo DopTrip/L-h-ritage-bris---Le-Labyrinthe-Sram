@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<title>Assassin Maze — Épreuve</title>
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="hud">
+    <div class="left">PV: <span id="hp">3</span></div>
+    <div class="center">Assassin Maze — Récupère l'artefact</div>
+    <div class="right">Temps: <span id="timer">01:20</span></div>
+  </div>
+  <div id="gamewrap">
+    <canvas id="game"></canvas>
+    <div id="overlay" class="hidden"><div id="msg"></div></div>
+  </div>
+  <div id="controls">Déplacements: flèches / ZQSD — Furtivité: Espace (3s, 10s recharge) — 80s</div>
+  <script src="main.js"></script>
+</body>
+</html>
